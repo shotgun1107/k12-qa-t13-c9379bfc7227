@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "service_id": "qa-t13-c9379bfc7227",
+  "runtime": {"profile": "static", "command": [], "port": 8080, "memory_mib": 128, "cpu": 1, "pids": 32},
+  "data": {"kind": "sqlite", "quota_mib": 64},
+  "migrations": "k12/migrations",
+  "health": {"path": "/healthz", "version_path": "/version"},
+  "read": {"logs": false, "metrics": false},
+  "restore_check": {"max_age_hours": 24, "tables": {"qa_marker": {"min_rows": 1}}},
+  "egress": [], "secrets": [], "domains": []
+}

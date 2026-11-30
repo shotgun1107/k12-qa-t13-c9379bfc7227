@@ -1,0 +1,5 @@
+{
+  "tests": [["python3", "-I", "-B", "check.py", "http"]],
+  "locks": [],
+  "migration_check": ["python3", "-I", "-B", "check.py", "sqlite"]
+}
