@@ -1,0 +1,5 @@
+FROM docker.io/library/python@sha256:22eafb370920ad8b429e0aec3fff433e0669968519f5d60469d83729c138b28b
+WORKDIR /app
+COPY server.py /app/
+EXPOSE 8080
+CMD ["/usr/local/bin/python3","-I","-B","/app/server.py"]
