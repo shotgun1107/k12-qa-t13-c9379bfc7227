@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "kind": "expand",
+  "from": "S0",
+  "to": "S1",
+  "sql": "CREATE TABLE qa_added(id INTEGER PRIMARY KEY);",
+  "checks": [
+    "SELECT COUNT(*) > 0 FROM qa_marker"
+  ],
+  "accepts": [
+    "S0",
+    "S1"
+  ]
+}

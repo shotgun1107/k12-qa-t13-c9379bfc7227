@@ -8,7 +8,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 MARKER = "qa-t13-baseline"
-VERSION_STATUS = HTTPStatus.OK
+VERSION_STATUS = HTTPStatus.SERVICE_UNAVAILABLE
 
 
 def marker_table_exists(db):
